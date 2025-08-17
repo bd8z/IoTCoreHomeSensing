@@ -1,0 +1,26 @@
+{   
+    "iotSetting": {
+        "iot_core_endpoint": "sample.iot.ap-northeast-1.amazonaws.com",
+        "mqtt_topic": "dt/homeCtrl/tokyo/",
+        "wifiPassword": "wiiPass",
+        "wifiSSID": "wifiSSD"
+    },
+    "harwareSetting":[
+        {
+            "name":"ESP32C3",
+            "discription":"ESP32C3 module with ESP32C3",
+            "clientPrefix":"esp32C3_",
+            "i2CPin_SDA":6,
+            "i2CPin_SCL":7,
+            "beepPin": 3
+        },
+                {
+            "name":"RP2040",
+            "discription":"Raspberry Pi Pico W with RP2040",
+            "clientPrefix":"picoW_",
+            "i2CPin_SDA":0,
+            "i2CPin_SCL":1
+        }
+    ]
+
+}
